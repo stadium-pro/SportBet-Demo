@@ -1,2 +1,14 @@
-# SportBet-Demo
-Demo sports website with football matches and virtual predictions.
+# SportBet Demo
+
+تطبيق عربي تجريبي لمتابعة مباريات كرة القدم والتنبؤ بنتائجها باستخدام نقاط افتراضية فقط. لا توجد أموال حقيقية أو عمليات إيداع أو سحب.
+
+## التشغيل محلياً
+
+```sh
+npm install
+npm run dev
+```
+
+## النشر
+
+يُنشر التطبيق تلقائياً على GitHub Pages عند دفع تحديث إلى فرع `main`.

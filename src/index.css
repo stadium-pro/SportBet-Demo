@@ -1,0 +1,17 @@
+:root {
+  font-family: 'Tajawal', Arial, sans-serif;
+  color: #1d2523;
+  background: #f4f6f3;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  --green: #176b4d;
+  --green-dark: #0f513a;
+  --lime: #d9ef70;
+  --line: #dde3de;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; min-height: 100vh; }
+button, input { font: inherit; }
+button { cursor: pointer; }
